@@ -5,3 +5,4 @@ Estudiante de Ingeniería de sistemas de la Pontificia Univeridad Javeriana, 9no
 ##  Federico Torres Mojica
 ##  Brayan Ricardo
 ##  Dorian Rene
+Estudiante de Ingeniería de sistemas de la Pontificia Univeridad Javeriana, 9no semestre. Énfasis en construcción de software y computación gráfica.
