@@ -5,8 +5,3 @@ Durante el proceso de elicitación de requerimientos y de análisis del proceso 
 ## Diagrama de clases:
 El diagrama de clases del proyecto WhiteDoc muestra la estructura del sistema en términos de objetos, clases, atributos, métodos y asociaciones. En concreto, el proyecto está basado en una estructura Modelo-Vista-Controlador (MVC), en la que todos conocen las entidades y las pantallas se comunican con un controlador principal que delega el trabajo al controlador pertinente.
 ![](https://github.com/compumovil2010/WhiteDoc/blob/Master/Documentaci%C3%B3n/Diagramas%20de%20clases/diagrama_clases_whitedoc.png)
-
-### Diagrama de clases de entidades:
-![](https://github.com/compumovil2010/WhiteDoc/blob/Master/Documentaci%C3%B3n/Diagramas%20de%20clases/Diagrama%20de%20clases%20(Entidades).jpg)
-
-Las entidades solo contienen datos y son conocidas por todos los componentes del proyecto. Busqueda es una clase auxiliar, pues no se almacena pero sirve para transferir datos entre componentes.
