@@ -1,6 +1,5 @@
 ## Integrantes del grupo:
-![]
-(https://github.com/compumovil2010/WhiteDoc/blob/Master/Integrantes/WhatsApp%20Image%202020-04-22%20at%208.41.34%20AM.jpeg)
+![](https://github.com/compumovil2010/WhiteDoc/blob/Master/Integrantes/WhatsApp%20Image%202020-04-22%20at%208.41.34%20AM.jpeg)
 ## Diagrama de casos de uso:
 Durante el proceso de elicitación de requerimientos y de análisis del proceso de ingeniería de software, se diseña el diagrama de casos de uso para representar la funcionalidad del sistema WhiteDoc. El siguiente diagrama muestra los diferentes casos de uso que conforman el proyecto y que describen individualmente cada función del sistema en términos de una secuencia de interacciones entre los actores y el sistema. En la aplicación móvil WhiteDoc se  establecieron los siguientes 3 actores: paciente/usuario, médico y sistema. Este último se encarga de iniciar interacciones automáticamente con el sistema para beneficio del paciente o del médico. Es importante aclarar que cada caso de uso incluye condiciones de entrada y de salida.
 ![](https://github.com/compumovil2010/WhiteDoc/blob/Master/Documentaci%C3%B3n/Diagrama%20de%20casos%20de%20uso/diagrama_cu_whitedoc.png)
